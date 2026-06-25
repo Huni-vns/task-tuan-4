@@ -1,0 +1,12 @@
+# Virtual environment
+.venv/
+
+# PyCharm
+.idea/
+
+# Thông tin nhạy cảm
+cau_hinh_db.py
+
+# Python cache
+__pycache__/
+*.pyc
